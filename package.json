@@ -1,0 +1,14 @@
+{
+  "name": "nodekb",
+  "version": "1.0.0",
+  "description": "simple app understanding",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index"
+  },  
+  "author": "Neemasree K",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
